@@ -17,7 +17,7 @@ Beacon provides the infrastructure for AI assistants to communicate via voice an
 - **Always-on daemon** - Background service ready to respond
 - **Wake word detection** - Local processing for instant activation
 - **Hybrid voice** - Local wake word + cloud STT/TTS (BYOK)
-- **Multi-channel messaging** - Discord, Slack, WhatsApp, Telegram, Signal, Teams, Matrix, Google Chat, iMessage
+- **Multi-channel messaging** - Discord, Telegram, Signal, Teams, Matrix, Google Chat, iMessage, and more
 - **Configurable personas** - Custom wake words, voices, and personalities via [persona.json](https://persona.omni.dev)
 - **Cross-platform** - Web, desktop, and mobile via Tauri
 - **BYOK** - Bring your own API keys for LLM and voice providers
@@ -25,7 +25,7 @@ Beacon provides the infrastructure for AI assistants to communicate via voice an
 ## Architecture
 
 ```
-Interfaces (Voice, Discord, Slack, WhatsApp, ...)
+Interfaces (Voice, Discord, Telegram, Signal, ...)
                     |
             Beacon Gateway
     (Daemon, Wake Word, STT/TTS, Channels)
